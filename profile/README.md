@@ -13,7 +13,7 @@ Kira Games builds tools for players and modders: a launcher for the GTA VI PC ru
 </div>
 
 <div align="center">
-  <a href="https://kiragames.de"><img src="https://img.shields.io/badge/WEBSITE-KIRAGAMES.DE-ffa400?labelColor=1d1e22&style=flat-square" alt="Website" /></a>
+  <a href="https://kiragames.de"><img src="https://img.shields.io/badge/WEBSITE-KIRAGAMES.DE-ff9500?labelColor=1d1e22&style=flat-square" alt="Website" /></a>
   <a href="https://fluxer.gg/szWfq5u4"><img src="https://img.shields.io/badge/FLUXER-SERVER-4641d9?labelColor=1d1e22&style=flat-square" alt="Fluxer server" /></a>
-  <a href="https://github.com/realBritakee"><img src="https://img.shields.io/badge/GITHUB-BRITAKEE-ffa400?labelColor=1d1e22&logo=github&logoColor=white&style=flat-square" alt="Britakee on GitHub" /></a>
+  <a href="https://github.com/realBritakee"><img src="https://img.shields.io/badge/GITHUB-BRITAKEE-ff9500?labelColor=1d1e22&logo=github&logoColor=white&style=flat-square" alt="Britakee on GitHub" /></a>
 </div>
